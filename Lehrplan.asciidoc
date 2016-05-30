@@ -1,0 +1,9 @@
+= Einordnung in den Lehrplan
+
+Die folgenden Einordnungen beziehen sich auf die Lehrpläne für Gymnasien in Rheinland-Pfalz.
+
+== http://lehrplaene.bildung-rp.de/no-cache/lehrplaene-nach-faechern.html?tx_abdownloads_pi1%5Baction%5D=getviewclickeddownload&tx_abdownloads_pi1%5Buid%5D=504&tx_abdownloads_pi1%5Bcid%5D=5786[Wahl-/Wahlpflichtfach]
+
+== http://lehrplaene.bildung-rp.de/no-cache/lehrplaene-nach-faechern.html?tx_abdownloads_pi1%5Baction%5D=getviewclickeddownload&tx_abdownloads_pi1%5Buid%5D=503[Grundfach]
+
+== http://lehrplaene.bildung-rp.de/no-cache/lehrplaene-nach-faechern.html?tx_abdownloads_pi1%5Baction%5D=getviewclickeddownload&tx_abdownloads_pi1%5Buid%5D=503[Leistungsfach]
