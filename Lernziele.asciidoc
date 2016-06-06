@@ -1,9 +1,18 @@
 = Lernziele
 
 == Groblernziele
+Die Schüler erarbeiten die Bedeutung von Sortieralgorithmen in der digitalen Welt, entwickeln teils selbstständig, teils unter Anleitung einen einfachen Sortieralgorithmus und wenden diesen auf einem einfachen Beispiel an.
 
 == Feinlernziele
 
 Die Schüler
 
-- ...
+* nennen effizientes Suchen in Listen als Motivation von Sortieralgorithmen
+* erklären die Bedeutung der Wahl der Sortiereigenschaft in komplexen Zusammenhängen
+* abstrahieren ein komplexes zu einem einfachen Sortierproblem
+* nennen einen einfachen Sortieralgorithmus und dessen Vorgehensweise
+* beschreiben die Grundidee des Algorithmus
+
+== Kompetenzen
+
+WARNING: Hier ist noch Baustelle
